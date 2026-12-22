@@ -19,6 +19,8 @@ import monitor from "../pics/monitor.jpg";
 import saber from "../pics/saber.jpg";
 import horror from "../pics/horror.jpg";
 import certificate from "../pics/certificate.jpg";
+import catwoman from "../pics/catwoman.jpg";
+import anni from "../pics/anni.jpg";
 
 
 import stoneHavenHero from "../pics/StoneHaven.jpg";
@@ -472,46 +474,59 @@ const skills = [
 
 
 const aboutArtworks = [
+
   {
-    src: artwork,
+    src: catwoman,
     alt: "Kyaw Myoe Hein artwork 01",
     title: "ARTWORK 01"
   },
 
   {
-    src: artwork2,
-    alt: "Placeholder for artwork 02",
+    src: anni,
+    alt: "Kyaw Myoe Hein artwork 02",
     title: "ARTWORK 02"
   },
 
   {
-    src: artwork3,
-    alt: "Placeholder for artwork 03",
-    title: "ARTWORK 03"
-  },
-
-  {
-    src: artwork4,
-    alt: "Placeholder for artwork 04",
+    src: artwork,
+    alt: "Kyaw Myoe Hein artwork 03",
     title: "ARTWORK 04"
   },
 
   {
-    src: saber,
+    src: artwork2,
     alt: "Placeholder for artwork 05",
+    title: "ARTWORK 05"
+  },
+
+  {
+    src: artwork3,
+    alt: "Placeholder for artwork 06",
     title: "ARTWORK 06"
   },
 
   {
-    src: monitor,
-    alt: "Placeholder for artwork 05",
+    src: artwork4,
+    alt: "Placeholder for artwork 07",
     title: "ARTWORK 07"
   },
 
   {
-    src: horror,
-    alt: "Placeholder for artwork 05",
+    src: saber,
+    alt: "Placeholder for artwork 08",
     title: "ARTWORK 08"
+  },
+
+  {
+    src: monitor,
+    alt: "Placeholder for artwork 09",
+    title: "ARTWORK 09"
+  },
+
+  {
+    src: horror,
+    alt: "Placeholder for artwork 10",
+    title: "ARTWORK 10"
   }
 ];
 
